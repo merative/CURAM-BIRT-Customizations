@@ -1,7 +1,7 @@
 # Cúram-BIRT-Customizations
 Cúram BIRT Customizations of specified artifacts contained in BIRT v4.20.0-202506110821
 
-The following files contained within the BIRT deliverable have been modified:
+The following files contained within the BIRT deliverable have been modified: 
 
 https://www.eclipse.org/downloads/download.php?file=/birt/updates/release/4.20.0/downloads/birt-source-4.20.0-202506110821.zip:
 
